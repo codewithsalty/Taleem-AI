@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="235" height="46" viewBox="0 0 235 46" role="img" aria-label="Live demo"><title>Live demo</title><style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','Courier New',monospace}
-@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+@keyframes pulse{0%,100%{opacity:.6}50%{opacity:1}}
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes bob{0%,100%{transform:translateY(3px)}50%{transform:translateY(-3px)}}
 @keyframes scan{0%{transform:translateX(-300px)}100%{transform:translateX(1300px)}}
