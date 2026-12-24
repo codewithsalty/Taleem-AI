@@ -70,9 +70,11 @@ Taleem AI is a study platform for Pakistani students. They can ask a question ou
 
 <br/>
 
-<h3><a href="#readme"><img src="assets/readme/s-flow.svg" width="100%" alt="How it works"/></a></h3>
+<h3><a href="#readme"><img src="assets/readme/s-flow.svg" width="100%" alt="RAG pipeline"/></a></h3>
 
-<p align="center"><a href="#readme"><img src="assets/readme/flow.svg" width="100%" alt="Voice or PDF to Whisper to retrieval to Llama 3.3 to answer"/></a></p>
+<p align="center"><a href="#readme"><img src="assets/readme/flow.svg" width="100%" alt="Index: upload, chunk, embed, store. Ask: question, Whisper, retrieve, Llama 3.3, answer"/></a></p>
+
+The tutor uses retrieval-augmented generation (RAG). Each document is split into 300-word chunks with a 50-word overlap and embedded with `nomic-embed-text-v1.5`. A question is matched against those chunks by cosine similarity, and the best passages go to the model as context.
 
 Groq runs Whisper large v3 for speech and Llama 3.3 70B for text. Genkit with Gemini covers the Google AI flows. The code for all of this lives in `src/server/ai`.
 
