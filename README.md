@@ -1,196 +1,152 @@
-<div align="center">
-  <br/>
-  <img src="resources/1 (1).png" alt="Taleem AI landing page showing the main interface" width="100%" style="max-width: 800px; border-radius: 12px;"/>
-  <br/><br/>
-
-  <h1>Taleem AI</h1>
-  <h3>AI-Powered Learning Platform for Pakistani Students</h3>
-
-  <p>
-    <strong>Learn Smarter, Speak Freely</strong>
-    <br/>
-    An AI tutor that understands Pakistan's curriculum and speaks your language.
-  </p>
-
-  <br/>
-
-  <p>
-    <a href="https://taleem-ai.vercel.app">Live Demo</a> •
-    <a href="#overview">Overview</a> •
-    <a href="#features">Features</a> •
-    <a href="#educational-games">Games</a> •
-    <a href="#gallery">Gallery</a> •
-    <a href="#tech-stack">Tech Stack</a>
-  </p>
-
-  <br/>
-</div>
-
----
-
-## Overview
-
-Taleem AI is a comprehensive AI-powered learning platform designed specifically for **Pakistani students**. It bridges the gap between rote memorisation and genuine conceptual understanding through cutting-edge artificial intelligence, tailored to Pakistan's education system, syllabus, and linguistic needs.
-
-The platform features a **voice-first bilingual interface** (English and Urdu), a **curriculum-grounded RAG system** that answers questions strictly from official textbooks, a complete **smart study suite**, a full **gamification engine** with six educational games, and a **personalised dashboard** for tracking progress.
+<p align="center"><img src="assets/readme/hero.svg" width="100%" alt="Taleem AI: learn smarter, speak freely, in Urdu or English"/></p>
 
 <p align="center">
-  <img src="resources/1 (2).png" alt="Taleem AI dashboard overview" width="45%" style="border-radius: 8px;"/>
-  <img src="resources/1 (3).png" alt="Taleem AI platform interface" width="45%" style="border-radius: 8px;"/>
+  <a href="https://taleem-ai.vercel.app"><img src="assets/readme/b-demo.svg" width="23%" alt="Live demo"/></a>
 </p>
 
-**Live:** [taleem-ai.vercel.app](https://taleem-ai.vercel.app)
+<p align="center"><img src="assets/readme/stats.svg" width="100%" alt="2 languages, 6 games, 15 AI flows, voice first"/></p>
 
----
+<br/>
 
-## Features
+<h3><img src="assets/readme/s-overview.svg" width="100%" alt="Overview"/></h3>
 
-### Voice-First Bilingual Interface
-
-Students interact naturally by speaking in English or Urdu. The platform supports full voice-based Q&A, navigation, and content generation, making advanced technology accessible to users of all technical backgrounds. Voice recognition and synthesis work seamlessly across both languages, allowing students to ask questions, request notes, or navigate the platform entirely hands-free.
+Taleem AI is a study platform for Pakistani students. They can ask a question out loud in Urdu or English, upload their own material and turn it into notes, quizzes and flashcards. Answers are grounded in the uploaded documents.
 
 <p align="center">
-  <img src="resources/1 (4).png" alt="Voice interface interaction" width="45%" style="border-radius: 8px;"/>
-  <img src="resources/1 (5).png" alt="Voice Q&A session" width="45%" style="border-radius: 8px;"/>
+  <img src="resources/1%20(1).png" width="49%" alt="Landing page"/>
+  <img src="resources/1%20(2).png" width="49%" alt="Dashboard"/>
 </p>
 
-### Curriculum-Grounded RAG Tutoring
 
-Unlike generic AI tools, Taleem AI knowledge base is built exclusively from official Pakistani curriculum textbooks, board papers, and user-uploaded materials. The retrieval-augmented generation system ensures answers are accurate, contextually relevant, and strictly grounded in provided sources, eliminating hallucination and off-topic responses.
+<br/>
 
-<p align="center">
-  <img src="resources/1 (6).png" alt="RAG tutoring interface showing document-grounded responses" width="45%" style="border-radius: 8px;"/>
-  <img src="resources/1 (7).png" alt="AI tutor chat interface in dark mode" width="45%" style="border-radius: 8px;"/>
-</p>
+<h3><img src="assets/readme/s-features.svg" width="100%" alt="Features"/></h3>
 
-### Smart Study Suite
-
-Upload any academic document and instantly generate study materials across multiple formats:
-
-- **AI Notes** with concept maps, diagrams, and key takeaways
-- **Interactive Quizzes** with real-time scoring and performance analytics
-- **Smart Flashcards** with swipe-based review and spaced repetition
-- **Professional Presentations** with slide-by-slide generation and formatting
-- **Past Paper Analysis** identifying recurring exam question patterns, topic weightage, and frequently tested concepts
-
-<p align="center">
-  <img src="resources/1 (8).png" alt="AI notes generation interface" width="30%" style="border-radius: 8px;"/>
-  <img src="resources/1 (9).png" alt="Interactive quiz with scoring" width="30%" style="border-radius: 8px;"/>
-  <img src="resources/1 (10).png" alt="Flashcard review system" width="30%" style="border-radius: 8px;"/>
-</p>
-
-### Gamified Learning Experience
-
-A complete gamification system designed to maintain student motivation and make studying enjoyable:
-
-| Feature | Description |
+| Feature | What it does |
 |---|---|
-| Leveling System | Progress from Beginner through Scholar to Ustaad |
-| Achievement Badges | Unlock milestones for streaks, quiz scores, and content creation |
-| Daily Streaks | Consecutive study day tracking with rewards |
-| Points System | Earn points for completing activities, quizzes, and study sessions |
-| Leaderboards | Subject-specific and overall rankings for friendly competition |
+| **AI tutor** | Text or voice chat that answers from your documents |
+| **Study suite** | Notes, concept maps, quizzes, flashcards and slides from one upload |
+| **Past papers** | Finds repeated questions and topic weightage |
+| **YouTube summarizer** | Turns a lecture link into structured notes |
+| **Progress** | XP, levels, streaks, badges and daily challenges |
+| **Parent view** | A separate dashboard for parents |
 
 <p align="center">
-  <img src="resources/1 (11).png" alt="Gamification dashboard with levels and achievements" width="45%" style="border-radius: 8px;"/>
-  <img src="resources/1 (12).png" alt="Student progress and achievements view" width="45%" style="border-radius: 8px;"/>
+  <img src="resources/1%20(4).png" width="49%" alt="Voice interface"/>
+  <img src="resources/1%20(6).png" width="49%" alt="Document-grounded tutor"/>
 </p>
-
-### Personalised Dashboard
-
-A motivational command centre that gives students complete visibility into their learning journey, including current level, XP, points, streak count, subject-wise performance breakdown with visual charts, quiz accuracy trends, achievement badges, and personalised study recommendations.
 
 <p align="center">
-  <img src="resources/1 (13).png" alt="Personalised learning dashboard with performance analytics" width="45%" style="border-radius: 8px;"/>
-  <img src="resources/1 (14).png" alt="Performance analytics and subject breakdown" width="45%" style="border-radius: 8px;"/>
+  <img src="resources/1%20(8).png" width="49%" alt="Notes generator"/>
+  <img src="resources/1%20(9).png" width="49%" alt="Quiz with scoring"/>
 </p>
 
-### YouTube Video Summariser
 
-Paste any educational video link and receive a concise, structured summary of key concepts. This feature saves hours of lecture review time by extracting the most important points, organising them into digestible sections, and presenting them alongside timestamps for quick reference.
+<br/>
 
-<p align="center">
-  <img src="resources/1 (15).png" alt="YouTube video summariser interface" width="45%" style="border-radius: 8px;"/>
-  <img src="resources/1 (16).png" alt="Generated video summary output" width="45%" style="border-radius: 8px;"/>
-</p>
+<h3><img src="assets/readme/s-games.svg" width="100%" alt="Games"/></h3>
 
-### AI Notes Generator
-
-Generate beautifully formatted, decorated study notes from any PDF or text input. The system automatically creates concept maps, extracts key terminology with definitions, and offers downloadable formats for offline study.
-
-<p align="center">
-  <img src="resources/1 (17).png" alt="AI notes generator input interface" width="45%" style="border-radius: 8px;"/>
-  <img src="resources/1 (18).png" alt="Generated study notes with concept maps" width="45%" style="border-radius: 8px;"/>
-</p>
-
-### RAG-Based AI Tutor (Text and Voice Mode)
-
-A conversational AI tutor available in both text-based chat and voice-based conversation modes. The tutor answers questions strictly within provided documents with no outside knowledge leakage, ensuring students receive accurate, curriculum-aligned responses every time.
-
-<p align="center">
-  <img src="resources/1 (19).png" alt="Text mode AI tutor conversation" width="45%" style="border-radius: 8px;"/>
-  <img src="resources/1 (20).png" alt="Voice mode AI tutor interaction" width="45%" style="border-radius: 8px;"/>
-</p>
-
----
-
-## Educational Games
-
-Six interactive games that reinforce learning through play. Each game targets different cognitive skills and subject areas:
-
-| Game | Focus | Description |
-|---|---|---|
-| Map Master | Geography | Map-based challenges covering physical and political geography |
-| Subject Sprint | General Knowledge | Fast-paced quiz game across all academic subjects |
-| Vocabulary Voyage | Language Learning | Vocabulary building through contextual word challenges |
-| Timeline Tank | History | Historical event sequencing and chronological ordering |
-| Urdu Hero | Urdu Literacy | Urdu language grammar, vocabulary, and comprehension |
-| Science Detective | Scientific Reasoning | Experiment-based puzzles and scientific inquiry challenges |
-
-<p align="center">
-  <img src="resources/1 (21).png" alt="Map Master geography game" width="30%" style="border-radius: 8px;"/>
-  <img src="resources/1 (22).png" alt="Subject Sprint quiz game" width="30%" style="border-radius: 8px;"/>
-  <img src="resources/1 (23).png" alt="Vocabulary Voyage language game" width="30%" style="border-radius: 8px;"/>
-</p>
-<p align="center">
-  <img src="resources/1 (24).png" alt="Timeline Tank history game" width="30%" style="border-radius: 8px;"/>
-  <img src="resources/1 (25).png" alt="Urdu Hero literacy game" width="30%" style="border-radius: 8px;"/>
-  <img src="resources/1 (26).png" alt="Science Detective puzzle game" width="30%" style="border-radius: 8px;"/>
-</p>
-
----
-
-## Gallery
-
-<div align="center">
-  <img src="resources/1 (27).png" alt="Additional platform screenshot" width="45%" style="border-radius: 8px;"/>
-</div>
-
----
-
-## Tech Stack
-
-<div align="center">
-
-| Technology | Purpose |
+| Game | Trains |
 |---|---|
-| <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white"/> | Frontend & Backend Framework |
-| <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/> | Programming Language |
-| <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/> | Auth, Firestore, Storage |
-| <img src="https://img.shields.io/badge/Groq-10a37f?style=for-the-badge&logo=openai&logoColor=white"/> | LLM & Embeddings API |
-| <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white"/> | Styling |
-| <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/> | Deployment |
+| **Map Master** | Geography of Pakistan |
+| **Subject Sprint** | Quick recall across subjects |
+| **Vocabulary Voyage** | Words in context |
+| **Timeline Tangle** | Order of historical events |
+| **Urdu Haroof Hero** | Urdu letters |
+| **Science Detective** | Scientific reasoning |
 
-</div>
+<p align="center">
+  <img src="resources/1%20(21).png" width="32%" alt="Map Master"/>
+  <img src="resources/1%20(22).png" width="32%" alt="Subject Sprint"/>
+  <img src="resources/1%20(23).png" width="32%" alt="Vocabulary Voyage"/>
+</p>
 
----
+<p align="center">
+  <img src="resources/1%20(24).png" width="32%" alt="Timeline Tangle"/>
+  <img src="resources/1%20(25).png" width="32%" alt="Urdu Haroof Hero"/>
+  <img src="resources/1%20(26).png" width="32%" alt="Science Detective"/>
+</p>
 
-<div align="center">
-  <p>Built by <a href="https://github.com/codewithsalty">Salman Khan</a></p>
-  <p>
-    <a href="https://taleem-ai.vercel.app">Live Demo</a> •
-    <a href="https://github.com/codewithsalty">GitHub</a> •
-    <a href="https://www.linkedin.com/in/s4lmankhan">LinkedIn</a> •
-    <a href="https://x.com/codewithsalty">X</a>
-  </p>
-</div>
+
+<br/>
+
+<h3><img src="assets/readme/s-flow.svg" width="100%" alt="How it works"/></h3>
+
+<p align="center"><img src="assets/readme/flow.svg" width="100%" alt="Voice or PDF to Whisper to retrieval to Llama 3.3 to answer"/></p>
+
+Groq runs Whisper large v3 for speech and Llama 3.3 70B for text. Genkit with Gemini covers the Google AI flows. The code for all of this lives in `src/server/ai`.
+
+<br/>
+
+<h3><img src="assets/readme/s-stack.svg" width="100%" alt="Tech stack"/></h3>
+
+<p align="center"><img src="assets/readme/stack.svg" width="100%" alt="Next.js 15, TypeScript, React, Tailwind, Firebase, Groq, Gemini, Vercel"/></p>
+
+<br/>
+
+<h3><img src="assets/readme/s-start.svg" width="100%" alt="Quick start"/></h3>
+
+```bash
+git clone https://github.com/codewithsalty/Taleem-AI.git
+cd Taleem-AI
+npm install
+cp .env.example .env.local
+npm run dev
+```
+
+Open http://localhost:3000. Only `GROQ_API_KEY` is required for the AI features. `.env.example` explains the optional Firebase and Gemini keys.
+
+<br/>
+
+<h3><img src="assets/readme/s-gallery.svg" width="100%" alt="Gallery"/></h3>
+
+<details>
+<summary><b>Dashboard, tutor and generators</b></summary>
+<br/>
+
+<p align="center">
+  <img src="resources/1%20(3).png" width="49%" alt="Platform interface"/>
+  <img src="resources/1%20(5).png" width="49%" alt="Voice session"/>
+</p>
+
+<p align="center">
+  <img src="resources/1%20(7).png" width="49%" alt="Tutor in dark mode"/>
+  <img src="resources/1%20(10).png" width="49%" alt="Flashcards"/>
+</p>
+
+<p align="center">
+  <img src="resources/1%20(11).png" width="49%" alt="Levels and achievements"/>
+  <img src="resources/1%20(12).png" width="49%" alt="Progress view"/>
+</p>
+
+<p align="center">
+  <img src="resources/1%20(13).png" width="49%" alt="Learning dashboard"/>
+  <img src="resources/1%20(14).png" width="49%" alt="Subject breakdown"/>
+</p>
+
+<p align="center">
+  <img src="resources/1%20(15).png" width="49%" alt="YouTube summarizer"/>
+  <img src="resources/1%20(16).png" width="49%" alt="Video summary"/>
+</p>
+
+<p align="center">
+  <img src="resources/1%20(17).png" width="49%" alt="Notes input"/>
+  <img src="resources/1%20(18).png" width="49%" alt="Generated notes"/>
+</p>
+
+<p align="center">
+  <img src="resources/1%20(19).png" width="49%" alt="Text tutor"/>
+  <img src="resources/1%20(20).png" width="49%" alt="Voice tutor"/>
+</p>
+
+
+</details>
+
+
+<br/>
+
+<p align="center"><img src="assets/readme/footer.svg" width="100%" alt="Built by Salman Khan"/></p>
+
+<p align="center">
+  <a href="https://github.com/codewithsalty">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/s4lmankhan">LinkedIn</a> &nbsp;·&nbsp; <a href="https://salman-khan.dev">Portfolio</a> &nbsp;·&nbsp; <a href="mailto:codewithsalty@gmail.com">Email</a>
+</p>
